@@ -141,6 +141,7 @@ a:hover { color: #9ff2ff; }
   font-weight: 600;
   text-decoration: none;
 }
+.badge:hover { border-color: var(--ink-soft); }
 .badge svg { width: 20px; height: 20px; fill: currentColor; }
 .platforms { color: var(--ink-soft); font-size: 14px; margin-top: 12px; }
 
